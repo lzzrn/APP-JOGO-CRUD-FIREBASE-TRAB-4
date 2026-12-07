@@ -9,7 +9,7 @@
 ## Integrantes
 
 - Liz Rosa (lzzrn - lizrngg@gmail.com)
-- Leonardo Banzana (Usuário GitHub - E-mail GitHub)
+- Leonardo Bazana (leeobazzana01)
 
 ## Professor
 
