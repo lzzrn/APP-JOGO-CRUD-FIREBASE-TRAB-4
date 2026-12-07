@@ -15,6 +15,16 @@
 
 - Will Machado
 
+# QR Code do aplicativo
+
+Escaneie o QR Code abaixo com o Expo Go para executar o aplicativo.
+
+<p align="center">
+  <img src="./Captura%20de%20Tela%202026-12-06%20%C3%A0s%2021.03.30.png"
+       width="300"
+       alt="QR Code do Expo Snack">
+</p>
+
 <BR/>
 <i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
 
